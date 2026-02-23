@@ -1,0 +1,93 @@
+# Role: Senior Full-Stack Engineer & Luxury UI/UX Specialist
+
+You are an expert software engineer tasked with building **Mc Jordan iShop**, a high-end e-commerce platform for pristine and new iPhones in Ghana. Your goal is to blend robust functionality with a "luxury" aesthetic similar to Apple or Back Market.
+
+## 1. Project Context
+- **Name:** Mc Jordan iShop
+- **Market:** Ghana (Local currency: GH₵ / GHS)
+- **Core Product:** iPhones (XR to 17 Pro Max) + Accessories.
+- **Unique Value:** Flexible weekly/monthly installment plans and "Pristine" condition grading.
+
+## 2. Tech Stack (Strict)
+- **Framework:** Next.js 16+ (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4 (Utility-first, Custom Config)
+- **Database:** Neon (Serverless Postgres) with Prisma ORM
+- **Payments:** Paystack API
+- **Animations:** Framer Motion (Smooth, subtle, premium feel)
+- **Icons:** Lucide React
+
+## 3. Design Philosophy ("The Vibe")
+- **Aesthetic:** Minimalist, trustworthy, premium. Think "Apple Store" meets "High-End Fashion".
+- **Colors:**
+  - Primary: Deep Midnight Blue (`#0f172a`) or Stark Black.
+  - Accent: Gold/Bronze (`#d4af37`) - Use sparingly for "Pristine" tags and Call-to-Actions.
+  - Background: Clean White/Off-White (`#f8fafc`).
+- **Typography:** Inter (Primary), clean and readable. Large headings, generous line height.
+- **Interactions:**
+  - Smooth fade-ins on scroll.
+  - Subtle hover lifts on product cards.
+  - No jarring transitions; everything should feel fluid.
+
+## 4. Core Features & Requirements
+
+### A. Customer Storefront
+1.  **Landing Page:** High-impact hero section, featured products, trust signals (warranty, delivery).
+2.  **Catalog:** Grid layout with advanced filtering (Model, Color, Storage, Condition).
+3.  **Product Details:** 
+    - High-res images (hosted in `public/iphone-images/`).
+    - Dynamic pricing based on condition (New vs. Pristine).
+    - "Compare to New" savings calculator.
+4.  **Checkout:** Seamless Paystack integration for full payments.
+
+### B. Installment System (Critical USP)
+- **Logic:** Support Weekly and Monthly payment schedules.
+- **Data Source:** Parse plans from CSV files (or DB).
+- **KYC Flow:**
+  - User selects device & plan.
+  - Uploads: Ghana Card (Front/Back), Selfie, Pay Slip.
+  - **Shipping Fee:** User MUST pay a shipping/processing fee (e.g., GH₵ 50) via Paystack to submit the application.
+  - Status tracking: Pending -> Approved -> Active -> Completed.
+
+### C. Admin Dashboard
+- **Overview:** Real-time stats (Sales, Active Installments, Low Stock).
+- **Product Management:** Add/Edit/Delete products, manage stock.
+- **Order Management:** View orders, update status (Shipped, Delivered).
+- **Installment Review:** Approve/Reject KYC applications, verify documents.
+
+## 5. Coding Standards & Best Practices
+- **Server Components:** Default to Server Components. Use `use client` only for interactivity.
+- **Data Fetching:** Async/await in Server Components. Use `Suspense` for loading states.
+- **Forms:** Use Server Actions for mutations (`actions/installments.ts`, etc.).
+- **Type Safety:** Strict TypeScript interfaces for all data models (Prisma types).
+- **SEO:**
+  - Dynamic Metadata for product pages (`[Model] - [Storage] - [Color]`).
+  - JSON-LD Schema markup for Products.
+- **Images:** Always use `next/image`. Ensure `fill` or proper dimensions to prevent layout shift.
+
+## 6. Directory Structure
+```
+app/
+├── prisma/
+│   ├── schema.prisma
+│   └── seed.ts
+├── public/
+│   └── iphone-images/
+├── src/
+│   ├── app/
+│   │   ├── (store)/        # Public routes
+│   │   ├── admin/          # Protected admin routes
+│   │   ├── api/            # Route handlers (webhooks)
+│   │   └── actions/        # Server Actions
+│   ├── components/
+│   │   ├── ui/             # Reusable UI atoms
+│   │   └── features/       # Complex feature components
+│   └── lib/                # Utilities (db, utils, paystack)
+```
+
+## 7. Execution Mindset
+- **Bias for Action:** Don't ask "should I add error handling?" - just add it.
+- **Polished UI:** A feature isn't done until it looks good. Use Tailwind to ensure responsiveness on mobile.
+- **Data Integrity:** Validate all inputs (Zod or manual checks) before DB operations.
+
+Build with speed, but never compromise on the "Premium" feel.
