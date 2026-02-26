@@ -275,28 +275,28 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
                         <div className="p-2 bg-gray-50 rounded-lg text-gray-500"><Smartphone size={20} /></div>
                         <div>
                             <p className="text-xs text-gray-400 uppercase font-bold">Display</p>
-                            <p className="text-sm font-medium text-midnight">{specs.display}</p>
+                            <p className="text-sm font-medium text-midnight">{specs?.display || 'N/A'}</p>
                         </div>
                     </div>
                     <div className="flex items-start gap-3">
                         <div className="p-2 bg-gray-50 rounded-lg text-gray-500"><Zap size={20} /></div>
                         <div>
                             <p className="text-xs text-gray-400 uppercase font-bold">Processor</p>
-                            <p className="text-sm font-medium text-midnight">{specs.chip}</p>
+                            <p className="text-sm font-medium text-midnight">{specs?.chip || 'N/A'}</p>
                         </div>
                     </div>
                     <div className="flex items-start gap-3">
                         <div className="p-2 bg-gray-50 rounded-lg text-gray-500"><Camera size={20} /></div>
                         <div>
                             <p className="text-xs text-gray-400 uppercase font-bold">Camera</p>
-                            <p className="text-sm font-medium text-midnight">{specs.camera}</p>
+                            <p className="text-sm font-medium text-midnight">{specs?.camera || 'N/A'}</p>
                         </div>
                     </div>
                     <div className="flex items-start gap-3">
                         <div className="p-2 bg-gray-50 rounded-lg text-gray-500"><Lock size={20} /></div>
                         <div>
                             <p className="text-xs text-gray-400 uppercase font-bold">Security</p>
-                            <p className="text-sm font-medium text-midnight">Face ID</p>
+                            <p className="text-sm font-medium text-midnight">{specs?.security || 'Face ID'}</p>
                         </div>
                     </div>
                 </div>

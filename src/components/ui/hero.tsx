@@ -20,7 +20,7 @@ export default function Hero() {
           >
             <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-gray-200 rounded-full text-xs font-medium text-gray-600 mb-8 hover:border-gold/50 transition-colors cursor-default shadow-sm">
               <span className="flex h-2 w-2 rounded-full bg-green-500"></span>
-              New Stock: iPhone 16 Series Available
+              New Stock: iPhone 17 Series Available
               <ChevronRight size={12} className="text-gray-400" />
             </div>
             
@@ -75,8 +75,8 @@ export default function Hero() {
                <div className="absolute inset-0 bg-gradient-to-tr from-gold/5 to-transparent rounded-[3rem] -rotate-6 scale-95 opacity-50" />
                <div className="relative h-full w-full bg-white rounded-[2.5rem] shadow-2xl shadow-gray-200/50 border border-white/50 overflow-hidden flex items-center justify-center p-12">
                   <Image 
-                    src="/iphone images/iphone 15 pro max (blue titanium).jpeg" 
-                    alt="iPhone 15 Pro Max" 
+                    src="/iphone images/iphone 17 pro (cosmic orange).jpg" 
+                    alt="iPhone 17 Pro" 
                     width={500}
                     height={600}
                     className="object-contain drop-shadow-2xl"

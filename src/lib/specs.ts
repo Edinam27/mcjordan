@@ -169,6 +169,69 @@ export const IPHONE_SPECS: Record<string, any> = {
     battery: 'Up to 27 hours video playback',
     security: 'Face ID',
     waterResistance: 'IP68'
+  },
+  'iPhone 16 Pro Max': {
+    display: '6.9-inch Super Retina XDR with ProMotion',
+    chip: 'A18 Pro chip',
+    camera: 'Pro camera system (48MP Fusion)',
+    frontCamera: '12MP TrueDepth camera',
+    battery: 'Up to 33 hours video playback',
+    security: 'Face ID',
+    waterResistance: 'IP68'
+  },
+  'iPhone 17': {
+    display: '6.1-inch Super Retina XDR with ProMotion',
+    chip: 'A19 chip',
+    camera: 'Advanced dual-camera system (48MP)',
+    frontCamera: '24MP TrueDepth camera',
+    battery: 'Up to 24 hours video playback',
+    security: 'Face ID',
+    waterResistance: 'IP68'
+  },
+  'iPhone 17 Pro': {
+    display: '6.3-inch Super Retina XDR with ProMotion',
+    chip: 'A19 Pro chip',
+    camera: 'Pro camera system (48MP)',
+    frontCamera: '24MP TrueDepth camera',
+    battery: 'Up to 29 hours video playback',
+    security: 'Face ID under display',
+    waterResistance: 'IP68'
+  },
+  'iPhone 17 Pro Max': {
+    display: '6.9-inch Super Retina XDR with ProMotion',
+    chip: 'A19 Pro chip',
+    camera: 'Pro camera system (48MP)',
+    frontCamera: '24MP TrueDepth camera',
+    battery: 'Up to 35 hours video playback',
+    security: 'Face ID under display',
+    waterResistance: 'IP68'
+  },
+  'iPhone XR': {
+    display: '6.1-inch Liquid Retina HD',
+    chip: 'A12 Bionic chip',
+    camera: '12MP Wide camera',
+    frontCamera: '7MP TrueDepth camera',
+    battery: 'Up to 16 hours video playback',
+    security: 'Face ID',
+    waterResistance: 'IP67'
+  },
+  'iPhone 12 mini': {
+    display: '5.4-inch Super Retina XDR',
+    chip: 'A14 Bionic chip',
+    camera: 'Dual 12MP camera system',
+    frontCamera: '12MP TrueDepth camera',
+    battery: 'Up to 15 hours video playback',
+    security: 'Face ID',
+    waterResistance: 'IP68'
+  },
+  'iPhone 13 mini': {
+    display: '5.4-inch Super Retina XDR',
+    chip: 'A15 Bionic chip',
+    camera: 'Dual 12MP camera system',
+    frontCamera: '12MP TrueDepth camera',
+    battery: 'Up to 17 hours video playback',
+    security: 'Face ID',
+    waterResistance: 'IP68'
   }
 };
 
