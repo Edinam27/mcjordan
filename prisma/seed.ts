@@ -67,7 +67,7 @@ async function main() {
     
     if (modelImages.length === 0) {
         // Fallback or generic image
-        // console.warn(`No images found for ${model}`);
+        console.warn(`No images found for ${model} (normalized: ${normalizedModel})`);
     } else {
         modelImages.forEach(file => {
             // Extract color from "iphone 17 (black).webp" -> "black"
