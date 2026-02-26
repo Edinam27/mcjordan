@@ -4,6 +4,8 @@ import { ArrowRight, Star, ShieldCheck, Truck, Clock } from "lucide-react";
 import { getUniqueModels } from "@/app/actions/product-actions";
 import ProductCard from "@/components/ui/product-card";
 
+export const dynamic = 'force-dynamic';
+
 export default async function HomePage() {
   const featuredProducts = await getUniqueModels();
 

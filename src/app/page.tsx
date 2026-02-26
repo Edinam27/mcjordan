@@ -4,6 +4,8 @@ import { getFeaturedProducts } from "@/app/actions/get-products";
 import { ShieldCheck, CreditCard, Truck, Smartphone, ArrowRight, CheckCircle2 } from "lucide-react";
 import Link from "next/link";
 
+export const dynamic = 'force-dynamic';
+
 export default async function Home() {
   const products = await getFeaturedProducts();
 

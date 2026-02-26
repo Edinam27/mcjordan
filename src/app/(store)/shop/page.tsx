@@ -1,6 +1,8 @@
 import ProductCard from "@/components/ui/product-card";
 import { getAllProducts } from "@/app/actions/product-actions";
 
+export const dynamic = 'force-dynamic';
+
 export const metadata = {
   title: "Shop iPhones in Ghana | Brand New & UK Used | Mc Jordan iShop",
   description: "Browse the best iPhone deals in Ghana. iPhone 16, 15, 14, 13 Series available. Pay Small-Small (Installments) or Buy Outright. Factory Unlocked & Warranty included.",

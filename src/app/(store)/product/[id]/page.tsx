@@ -8,6 +8,8 @@ import { getSpecsForModel } from "@/lib/specs";
 import AddToCartButton from "@/components/features/add-to-cart-button";
 import BuyNowButton from "@/components/features/buy-now-button";
 
+export const dynamic = 'force-dynamic';
+
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const product = await getProductById(id);
