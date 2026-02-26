@@ -1,54 +1,41 @@
-# UPSA English Proficiency Letter Generator
+# Joedy Shop (Mc Jordan iShop)
 
-This is a Next.js application designed to automate the creation of English proficiency letters for the UPSA School of Graduate Studies (Masters Programmes).
+A Next.js e-commerce application for selling iPhones and managing installment plans.
 
 ## Features
-- **Student Data Form**: Captures Name, Index Number, Programme, Completion Date, etc.
-- **Database Persistence**: Stores student records in a Neon (PostgreSQL) database using Prisma.
-- **PDF Generation**: Generates a downloadable PDF letter formatted exactly according to UPSA standards (Times New Roman, 13pt, official letterhead spacing).
+- **Product Catalog**: Browse iPhone series (17, 16, 15, etc.) with filtering.
+- **Installment Plans**: Apply for weekly/monthly payment plans.
+- **Shopping Cart**: Add items, manage quantities, and checkout.
+- **Admin Dashboard**: View product and application stats.
+- **Paystack Integration**: (Simulated) payment processing.
 
-## Prerequisites
-- Node.js (v18 or higher recommended)
-- A Neon (PostgreSQL) database account
+## Tech Stack
+- **Framework**: Next.js 16 (App Router)
+- **Database**: SQLite (via Prisma ORM)
+- **Styling**: Tailwind CSS v4
+- **State Management**: Zustand
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
 
-## Setup Instructions
+## Getting Started
 
 1.  **Install Dependencies**
     ```bash
     npm install
     ```
 
-2.  **Configure Database**
-    - Create a project in [Neon](https://neon.tech/).
-    - Copy your connection string.
-    - Open the `.env` file in the root directory.
-    - Replace the placeholder `DATABASE_URL` with your actual Neon connection string.
-
-    ```env
-    DATABASE_URL="postgresql://user:password@your-neon-host/neondb?sslmode=require"
-    ```
-
-3.  **Push Schema to Database**
-    Run the following command to create the tables in your Neon database:
+2.  **Database Setup**
     ```bash
+    npx prisma generate
     npx prisma db push
+    # Optional: Seed data
+    npx tsx prisma/seed.ts
     ```
 
-4.  **Run the Development Server**
+3.  **Run Development Server**
     ```bash
     npm run dev
     ```
 
-5.  **Access the Application**
-    Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## Usage
-1.  Fill out the student details form.
-2.  Click "Generate Letter".
-3.  You will be redirected to a preview page where you can view and download the PDF.
-
-## Project Structure
-- `app/page.tsx`: Main entry point with the student form.
-- `app/api/students`: API routes for saving student data.
-- `components/LetterPDF.tsx`: The PDF template definition.
-- `prisma/schema.prisma`: Database schema definition.
+4.  **Open Browser**
+    Visit [http://localhost:3000](http://localhost:3000).
